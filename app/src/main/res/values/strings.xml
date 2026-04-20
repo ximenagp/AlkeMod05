@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AlkeMod05</string>
+    <string name="retirar">Retirar</string>
+    <string name="depositar">Depositar</string>
+        <string name="balance">Balance</string>
+    <string name="bienvenido_usuario">Bienvenido usuario!</string>
+    <string name="transacciones">Transacciones</string>
+    <string name="ver_transacciones">Ver transacciones</string>
+    <string name="deposita_una_catidad">Deposita una catidad</string>
+    <string name="deposito">Deposito</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="ok">Ok</string>
+    <string name="monto_a_retirar">Monto a retirar</string>
+    <string name="retiro_de_dinero">Retiro de dinero</string>
+    <string name="_0">0</string>
+</resources>
